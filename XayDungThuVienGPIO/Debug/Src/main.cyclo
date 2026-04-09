@@ -1,0 +1,5 @@
+../Src/main.c:65:13:led_Init	1
+../Src/main.c:80:13:buzzer_Init	1
+../Src/main.c:95:13:buttonB2_Init	1
+../Src/main.c:108:13:mainInit	1
+../Src/main.c:116:5:main	2

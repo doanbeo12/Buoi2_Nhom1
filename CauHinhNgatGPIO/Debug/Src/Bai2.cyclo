@@ -1,0 +1,6 @@
+../Src/Bai2.c:18:13:delay_ms	2
+../Src/Bai2.c:23:13:Led_Init	1
+../Src/Bai2.c:39:13:Interrupt_Init	1
+../Src/Bai2.c:76:13:Led_Write	2
+../Src/Bai2.c:88:6:EXTI3_IRQHandler	2
+../Src/Bai2.c:98:5:main	2
